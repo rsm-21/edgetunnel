@@ -8,3 +8,5 @@ binding = "KV"
 id = "58a325a0ce59400ca6fbade0e14c8e83"
 
 # deploy edgetunnel
+
+# no-bundle
